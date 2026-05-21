@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Web Component - Profile Card</title>
+    </head>
+
+    <body>
+        <profile-card>
+            <img slot="pfp" src="../assets/Screenshot.png" />
+            <h2 slot="usr">Sayandip Dutta</h2>
+            <h3 slot="bio">Learning Web Components</h3>
+        </profile-card>
+        <script
+            type="module"
+            src="../../dist/examples/profile.js">
+        </script>
+        <style>
+              img {
+                  height: auto;
+                  max-width: 400px;
+                  object-fit: contain;
+                  border-radius: 12px;
+              }
+        </style>
+    </body>
+</html>
+
+
